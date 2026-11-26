@@ -1,0 +1,510 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact | Shivani Maske</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f4edff;
+    color: #302044;
+}
+
+/* NAVBAR */
+.site-header {
+    background: white;
+    padding: 18px 0;
+    box-shadow: 0 3px 15px rgba(60,30,100,0.08);
+}
+
+.container {
+    width: 88%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.brand {
+    color: #642fa7;
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.logo {
+    background: #7138bd;
+    color: white;
+    padding: 7px 12px;
+    border-radius: 10px;
+}
+
+nav {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #514763;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover,
+nav a.active {
+    color: #783bc2;
+}
+
+.navbtn {
+    background: #7138bd;
+    color: white !important;
+    padding: 10px 20px;
+    border-radius: 25px;
+}
+
+/* CONTACT SECTION */
+.section {
+    padding: 75px 0;
+    background: linear-gradient(135deg, #e8d9ff, #f9f6ff, #dfcaff);
+    min-height: 85vh;
+}
+
+.form-layout {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.eyebrow {
+    color: #783bc2;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+    font-size: 13px;
+}
+
+h1 {
+    font-size: 43px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+h1 em {
+    color: #783bc2;
+    font-style: normal;
+}
+
+.muted {
+    color: #70657e;
+    line-height: 1.8;
+}
+
+/* CONNECT CARDS */
+.connect-list {
+    display: grid;
+    gap: 13px;
+    margin-top: 25px;
+}
+
+.connect-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(80,40,130,0.06);
+    transition: 0.3s;
+}
+
+.connect-item:hover {
+    transform: translateX(5px);
+}
+
+.connect-icon {
+    width: 42px;
+    height: 42px;
+    background: #eee3ff;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    font-size: 20px;
+}
+
+.connect-item b {
+    color: #642fa7;
+    font-size: 14px;
+}
+
+.connect-item p {
+    color: #776d82;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+.note {
+    background: white;
+    padding: 22px;
+    margin-top: 25px;
+    border-left: 5px solid #783bc2;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(80,40,130,0.07);
+}
+
+.note b {
+    color: #642fa7;
+}
+
+.note p {
+    color: #776d82;
+    margin-top: 8px;
+    line-height: 1.7;
+}
+
+/* FORM CARD */
+.form {
+    background: white;
+    padding: 35px;
+    border-radius: 22px;
+    box-shadow: 0 12px 35px rgba(80,40,130,0.12);
+    border: 1px solid #eee4fa;
+}
+
+.form h2 {
+    color: #512b82;
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.form > p {
+    margin-bottom: 25px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+label {
+    display: block;
+    color: #49365f;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 13px;
+    margin-top: 8px;
+    border: 1px solid #d9c8ef;
+    border-radius: 10px;
+    outline: none;
+    background: #fcfaff;
+    color: #302044;
+    font-size: 14px;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #783bc2;
+    box-shadow: 0 0 0 3px rgba(120,59,194,0.10);
+}
+
+textarea {
+    resize: vertical;
+}
+
+.btn {
+    display: inline-block;
+    background: #7138bd;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #51228f;
+    transform: translateY(-2px);
+}
+
+.disclaimer {
+    display: block;
+    color: #8a8094;
+    margin-top: 17px;
+    font-size: 12px;
+}
+
+/* FOOTER */
+footer {
+    background: #261638;
+    color: white;
+    padding: 23px 0;
+}
+
+.foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 13px;
+    color: #d9cce8;
+}
+
+/* MOBILE */
+@media(max-width: 800px) {
+    .form-layout {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    .form {
+        padding: 25px;
+    }
+}
+
+@media(max-width: 550px) {
+    .nav {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 14px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .section {
+        padding: 45px 0;
+    }
+
+    .foot {
+        justify-content: center;
+        text-align: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="site-header">
+    <div class="container nav">
+
+        <a class="brand" href="index.html">
+            <span class="logo">S</span> Shivani Portfolio
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="college.html">Education</a>
+            <a href="project.html">Projects</a>
+            <a class="navbtn active" href="signup.html">Contact</a>
+        </nav>
+
+    </div>
+</header>
+
+<!-- CONTACT SECTION -->
+<main class="section">
+
+<div class="container form-layout">
+
+    <!-- LEFT CONTENT -->
+
+    <div>
+
+        <p class="eyebrow">LET'S CONNECT</p>
+
+        <h1>
+            Let's Connect
+            <em>& Grow Together.</em>
+        </h1>
+
+        <p class="muted">
+            Hello! I'm Shivani Maske, an Engineering student
+            specializing in Artificial Intelligence and Data Science.
+            I'm always excited to connect with new people,
+            exchange ideas and explore learning opportunities.
+        </p>
+
+        <!-- CONNECT OPPORTUNITIES -->
+
+        <div class="connect-list">
+
+            <div class="connect-item">
+                <div class="connect-icon">🎓</div>
+                <div>
+                    <b>Learning & Knowledge Sharing</b>
+                    <p>Connect to exchange knowledge and ideas.</p>
+                </div>
+            </div>
+
+            <div class="connect-item">
+                <div class="connect-icon">💻</div>
+                <div>
+                    <b>Project Collaboration</b>
+                    <p>Let's explore ideas and work on projects together.</p>
+                </div>
+            </div>
+
+            <div class="connect-item">
+                <div class="connect-icon">🚀</div>
+                <div>
+                    <b>Internship Opportunities</b>
+                    <p>Open to learning opportunities and internships.</p>
+                </div>
+            </div>
+
+            <div class="connect-item">
+                <div class="connect-icon">🤝</div>
+                <div>
+                    <b>Professional Networking</b>
+                    <p>Connect, share experiences and grow together.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="note">
+            <b>✦ Let's Connect!</b>
+            <p>
+                Whether you have a project idea, internship opportunity,
+                suggestion or simply want to exchange ideas,
+                feel free to reach out. I'd love to hear from you!
+            </p>
+        </div>
+
+    </div>
+
+    <!-- CONTACT FORM -->
+
+    <form class="form" action="#" method="get">
+
+        <h2>Get In Touch</h2>
+
+        <p class="muted">
+            I'd be happy to hear from you. Send me a message!
+        </p>
+
+        <div class="form-row">
+
+            <label>
+                First Name *
+                <input type="text"
+                       name="first_name"
+                       placeholder="Enter first name"
+                       required>
+            </label>
+
+            <label>
+                Last Name *
+                <input type="text"
+                       name="last_name"
+                       placeholder="Enter last name"
+                       required>
+            </label>
+
+        </div>
+
+        <div class="form-row">
+
+            <label>
+                Email Address *
+                <input type="email"
+                       name="email"
+                       placeholder="Enter email address"
+                       required>
+            </label>
+
+            <label>
+                Phone Number
+                <input type="tel"
+                       name="phone"
+                       pattern="[0-9]{10}"
+                       maxlength="10"
+                       placeholder="10-digit phone number">
+            </label>
+
+        </div>
+
+        <label>
+            Purpose of Contact *
+            <input type="text"
+                   name="subject"
+                   placeholder="e.g. Internship / Project / Collaboration"
+                   required>
+        </label>
+
+        <label>
+            Your Message *
+            <textarea name="message"
+                      rows="4"
+                      placeholder="Write your message here..."
+                      required></textarea>
+        </label>
+
+        <button class="btn" type="submit">
+            Send Message ↗
+        </button>
+
+        <small class="disclaimer">
+            Thank you for your interest in connecting with me!
+        </small>
+
+    </form>
+
+</div>
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+    <div class="container foot">
+        <b>Shivani Maske</b>
+        <span>AI &amp; Data Science Engineering Student</span>
+        <span>© 2026 Shivani Maske</span>
+    </div>
+</footer>
+
+</body>
+</html>

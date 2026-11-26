@@ -1,0 +1,922 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shivani Maske | AI & Data Science Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #faf8ff;
+    color: #302044;
+}
+
+.container {
+    width: 88%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+section {
+    scroll-margin-top: 85px;
+}
+
+/* NAVBAR */
+header {
+    background: white;
+    padding: 18px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px rgba(60,30,100,0.08);
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.brand {
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: bold;
+    color: #642fa7;
+}
+
+.brand span {
+    color: #9b68d5;
+}
+
+.logo {
+    background: #7138bd;
+    color: white;
+    padding: 7px 12px;
+    border-radius: 10px;
+}
+
+nav {
+    display: flex;
+    gap: 23px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #514763;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #783bc2;
+}
+
+.nav-contact {
+    background: #7138bd;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    background: #7138bd;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 30px;
+    font-weight: 600;
+    margin: 5px 8px 5px 0;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #51228f;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    background: white;
+    color: #7138bd;
+    border: 1px solid #7138bd;
+}
+
+/* HERO */
+.hero {
+    padding: 85px 0;
+    background: linear-gradient(135deg,#eee3ff,#faf8ff,#e3d2ff);
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 0.8fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.eyebrow {
+    color: #783bc2;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 17px;
+}
+
+.hero h1 {
+    font-size: 49px;
+    line-height: 1.2;
+    color: #302044;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #783bc2;
+}
+
+.hero-text {
+    color: #71677e;
+    line-height: 1.9;
+    font-size: 16px;
+    margin-bottom: 25px;
+    max-width: 650px;
+}
+
+.availability {
+    display: inline-block;
+    background: white;
+    color: #61349b;
+    padding: 9px 15px;
+    border-radius: 25px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+/* PROFILE */
+.profile-card {
+    background: white;
+    border-radius: 25px;
+    padding: 32px 25px;
+    text-align: center;
+    box-shadow: 0 12px 35px rgba(80,40,130,0.12);
+    border: 1px solid #eee4fa;
+}
+
+.profile-img {
+    width: 165px;
+    height: 165px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #e4d2ff;
+    margin-bottom: 18px;
+}
+
+.profile-card h2 {
+    color: #512b82;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.profile-card p {
+    color: #756b81;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.profile-tag {
+    display: inline-block;
+    background: #f0e6ff;
+    color: #7138bd !important;
+    padding: 8px 13px;
+    border-radius: 20px;
+    margin-top: 15px;
+}
+
+/* COMMON SECTION */
+.section {
+    padding: 75px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 42px;
+}
+
+.section-title h2 {
+    font-size: 34px;
+    color: #342249;
+    margin-bottom: 12px;
+}
+
+.section-title h2 span {
+    color: #783bc2;
+}
+
+.section-title p {
+    color: #766c80;
+    line-height: 1.8;
+}
+
+/* ABOUT */
+.about-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.about-text {
+    color: #71677e;
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+.about-box {
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
+    border-left: 5px solid #783bc2;
+    box-shadow: 0 7px 22px rgba(80,40,130,0.07);
+}
+
+.about-box h3 {
+    color: #512b82;
+    margin-bottom: 12px;
+}
+
+.about-box p {
+    color: #71677e;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* SKILLS */
+.skills {
+    background: #f1eaff;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 23px;
+}
+
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
+    border: 1px solid #eee4fa;
+    box-shadow: 0 7px 22px rgba(80,40,130,0.06);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(80,40,130,0.13);
+}
+
+.card-icon {
+    width: 50px;
+    height: 50px;
+    background: #eee3ff;
+    color: #7138bd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 14px;
+    font-size: 24px;
+    margin-bottom: 18px;
+}
+
+.card h3 {
+    color: #512b82;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #71687c;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* EDUCATION */
+.education-card {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 32px;
+    border-radius: 20px;
+    border-left: 5px solid #783bc2;
+    box-shadow: 0 8px 25px rgba(80,40,130,0.08);
+}
+
+.education-card h3 {
+    color: #512b82;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.education-card p {
+    color: #71677e;
+    line-height: 1.8;
+    margin: 5px 0;
+}
+
+.education-year {
+    display: inline-block;
+    background: #eee3ff;
+    color: #7138bd;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+/* PROJECTS */
+.projects {
+    background: #f7f2ff;
+}
+
+.project-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(80,40,130,0.08);
+    border: 1px solid #eee4fa;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+}
+
+.project-top {
+    background: linear-gradient(135deg,#6835aa,#9b6bd4);
+    color: white;
+    padding: 35px 20px;
+    text-align: center;
+    font-size: 42px;
+}
+
+.project-content {
+    padding: 25px;
+}
+
+.project-content h3 {
+    color: #512b82;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.project-content p {
+    color: #71687c;
+    line-height: 1.8;
+    font-size: 14px;
+    margin-bottom: 17px;
+}
+
+.project-link {
+    display: inline-block;
+    text-decoration: none;
+    color: #7138bd;
+    font-weight: 700;
+    border-bottom: 1px solid #7138bd;
+}
+
+/* QUOTE */
+.quote {
+    background: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.quote h2 {
+    color: #7138bd;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.quote p {
+    color: #71677e;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* CONTACT */
+.cta {
+    background: linear-gradient(120deg,#582795,#8548ce);
+    color: white;
+    padding: 55px 0;
+}
+
+.cta-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.cta h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.cta p {
+    color: #eee4ff;
+    line-height: 1.8;
+}
+
+.cta .btn {
+    background: white;
+    color: #642fa7;
+}
+
+/* FOOTER */
+footer {
+    background: #261638;
+    color: #d9cce8;
+    padding: 28px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+    font-size: 13px;
+}
+
+footer b {
+    color: white;
+}
+
+/* RESPONSIVE */
+@media(max-width:850px) {
+    .hero-grid,
+    .about-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .profile-card {
+        max-width: 400px;
+        margin: auto;
+        width: 100%;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(max-width:600px) {
+    .nav {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 13px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 55px 0;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 55px 0;
+    }
+
+    .section-title h2 {
+        font-size: 28px;
+    }
+
+    .cta-inner,
+    .footer-content {
+        justify-content: center;
+        text-align: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <div class="container nav">
+
+        <a href="index.html" class="brand">
+            <span class="logo">S</span> Shivani<span>Portfolio</span>
+        </a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="college.html">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="signup.html" class="nav-contact">Contact</a>
+        </nav>
+
+    </div>
+</header>
+
+<main>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+    <div class="container hero-grid">
+
+        <div>
+            <div class="availability">
+                ✦ Engineering Student | AI & Data Science
+            </div>
+
+            <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>
+                Hi, I'm <span>Shivani Maske</span>
+                <br>Learning Today, Innovating Tomorrow.
+            </h1>
+
+            <p class="hero-text">
+                I am a Third Year Engineering student specializing
+                in Artificial Intelligence and Data Science.
+                I am passionate about technology, problem-solving,
+                learning new concepts and developing meaningful
+                projects.
+            </p>
+
+            <a href="#projects" class="btn">
+                Explore My Projects ↗
+            </a>
+
+            <a href="signup.html" class="btn btn-outline">
+                Contact Me
+            </a>
+        </div>
+
+        <div class="profile-card">
+
+            <img src="images/shivani.png"
+                 alt="Shivani Maske"
+                 class="profile-img">
+
+            <h2>Shivani Maske</h2>
+
+            <p>Third Year Engineering Student</p>
+
+            <p>Annasaheb Dange College of Engineering, Ashta</p>
+
+            <span class="profile-tag">
+                AI & Data Science
+            </span>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+    <div class="container">
+
+        <div class="section-title">
+            <p class="eyebrow">GET TO KNOW ME</p>
+            <h2>About <span>Me</span></h2>
+            <p>A little introduction about my academic and learning journey.</p>
+        </div>
+
+        <div class="about-grid">
+
+            <div class="about-text">
+                <p>
+                    Hello! I am Shivani Maske, an Engineering student
+                    specializing in Artificial Intelligence and Data
+                    Science.
+                </p>
+
+                <br>
+
+                <p>
+                    I enjoy exploring how technology can solve real-world
+                    problems. My interests include Artificial Intelligence,
+                    Machine Learning, Data Analytics and Web Development.
+                </p>
+
+                <br>
+
+                <p>
+                    I believe in continuous learning and improving my
+                    knowledge through practical projects and new
+                    experiences.
+                </p>
+            </div>
+
+            <div class="about-box">
+                <h3>My Learning Philosophy</h3>
+
+                <p>
+                    Learn new concepts, practice consistently,
+                    explore creative ideas and turn knowledge
+                    into practical solutions.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section skills" id="skills">
+    <div class="container">
+
+        <div class="section-title">
+            <p class="eyebrow">MY INTERESTS</p>
+            <h2>Skills & <span>Learning Areas</span></h2>
+            <p>Technologies and subjects I am interested in exploring.</p>
+        </div>
+
+        <div class="card-grid">
+
+            <article class="card">
+                <div class="card-icon">✧</div>
+                <h3>Artificial Intelligence</h3>
+                <p>
+                    Exploring AI concepts and intelligent systems
+                    that can help solve practical problems.
+                </p>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">⌘</div>
+                <h3>Data Science</h3>
+                <p>
+                    Learning how to understand data, identify
+                    patterns and discover useful insights.
+                </p>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">◈</div>
+                <h3>Machine Learning</h3>
+                <p>
+                    Exploring machine learning concepts and
+                    how systems learn from data.
+                </p>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">↗</div>
+                <h3>Web Development</h3>
+                <p>
+                    Practicing HTML and CSS to build
+                    structured and user-friendly websites.
+                </p>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">▦</div>
+                <h3>Data Analytics</h3>
+                <p>
+                    Interested in data interpretation,
+                    visualization and analytical thinking.
+                </p>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">✦</div>
+                <h3>Problem Solving</h3>
+                <p>
+                    Developing logical thinking and exploring
+                    creative approaches to challenges.
+                </p>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="section" id="education">
+    <div class="container">
+
+        <div class="section-title">
+            <p class="eyebrow">MY ACADEMIC JOURNEY</p>
+            <h2>Education</h2>
+        </div>
+
+        <div class="education-card">
+            <p class="eyebrow">CURRENT EDUCATION</p>
+
+            <h3>Engineering – Artificial Intelligence & Data Science</h3>
+
+            <p>
+                Annasaheb Dange College of Engineering, Ashta
+            </p>
+
+            <p>Third Year Engineering Student</p>
+
+            <span class="education-year">
+                Currently Pursuing
+            </span>
+
+            <br><br>
+
+            <a href="college.html" class="project-link">
+                More About My Education ↗
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section projects" id="projects">
+    <div class="container">
+
+        <div class="section-title">
+            <p class="eyebrow">MY PRACTICAL WORK</p>
+            <h2>Featured <span>Projects</span></h2>
+            <p>
+                Projects that represent my learning and interest
+                in technology.
+            </p>
+        </div>
+
+        <div class="card-grid">
+
+            <article class="project-card">
+
+                <div class="project-top">🚗</div>
+
+                <div class="project-content">
+
+                    <h3>Fleet Management System</h3>
+
+                    <p>
+                        A project focused on vehicle and fleet
+                        management, helping organize vehicle
+                        information and fleet operations.
+                    </p>
+
+                    <a class="project-link"
+                       href="https://github.com/8329293574/Fleet-Management-System"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        View on GitHub ↗
+                    </a>
+
+                </div>
+            </article>
+
+            <article class="project-card">
+
+                <div class="project-top">🛡️</div>
+
+                <div class="project-content">
+
+                    <h3>She Shield – Women Safety</h3>
+
+                    <p>
+                        A women safety project focused on
+                        safety-related information and
+                        location-based heatmap visualization.
+                    </p>
+
+                    <a class="project-link"
+                       href="https://github.com/8329293574/She-Shield"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        View on GitHub ↗
+                    </a>
+
+                </div>
+            </article>
+<article class="project-card">
+
+    <div class="project-top">🧠</div>
+
+    <div class="project-content">
+
+        <h3>Human Stress Level Prediction</h3>
+
+        <p>
+            A machine learning project focused on predicting
+            human stress levels using data analysis and
+            predictive modeling techniques.
+        </p>
+
+        <a class="project-link"
+           href="https://github.com/8329293574/Human-Stress-Level-Prediction"
+           target="_blank"
+           rel="noopener noreferrer">
+            View on GitHub ↗
+        </a>
+
+    </div>
+
+</article>
+        </div>
+
+        <div style="text-align:center;margin-top:30px;">
+            <a href="project.html" class="btn">
+                View All Projects ↗
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- QUOTE -->
+<section class="quote">
+    <div class="container">
+
+        <p class="eyebrow">MY MOTIVATION</p>
+
+        <h2>“Learning never stops.”</h2>
+
+        <p>
+            Every new concept is an opportunity to grow,
+            every challenge is an opportunity to improve.
+        </p>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="cta">
+    <div class="container cta-inner">
+
+        <div>
+            <p class="eyebrow" style="color:#e6d5ff;">
+                LET'S CONNECT
+            </p>
+
+            <h2>Let's Create Something Meaningful!</h2>
+
+            <p>
+                Have an idea, suggestion or opportunity?
+                I would be happy to connect.
+            </p>
+        </div>
+
+        <a href="signup.html" class="btn">
+            Get in Touch ↗
+        </a>
+
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container footer-content">
+
+        <b>Shivani Maske</b>
+
+        <span>AI & Data Science Engineering Student</span>
+
+        <span>© 2026 Shivani Maske</span>
+
+    </div>
+</footer>
+
+</body>
+</html>

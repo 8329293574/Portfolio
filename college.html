@@ -1,0 +1,738 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Education | Shivani Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --purple: #7138bd;
+    --light-purple: #eee5ff;
+    --dark: #302044;
+    --white: #ffffff;
+    --text: #82758f;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #faf8ff;
+    color: var(--dark);
+}
+
+/* NAVBAR */
+
+nav {
+    width: 100%;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255,255,255,0.97);
+    box-shadow: 0 3px 18px rgba(70,35,110,0.07);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    color: var(--purple);
+}
+
+.logo span {
+    color: var(--dark);
+}
+
+nav ul {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+}
+
+nav ul a {
+    text-decoration: none;
+    color: var(--dark);
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav ul a:hover,
+nav ul a.active {
+    color: var(--purple);
+}
+
+/* HERO SECTION */
+
+.hero {
+    padding: 80px 8% 65px;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        #f2eaff,
+        #faf8ff,
+        #eee5ff
+    );
+}
+
+.tag {
+    display: inline-block;
+    padding: 8px 20px;
+    border-radius: 30px;
+    background: white;
+    color: var(--purple);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(35px,5vw,55px);
+    line-height: 1.25;
+    margin-bottom: 17px;
+}
+
+.hero h1 span {
+    color: var(--purple);
+}
+
+.hero p {
+    max-width: 620px;
+    margin: auto;
+    color: var(--text);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.hero .motto {
+    margin-top: 24px;
+    color: var(--purple);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+/* COMMON */
+
+.container {
+    width: 84%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.section-title small {
+    color: var(--purple);
+    font-weight: 700;
+    letter-spacing: 3px;
+    font-size: 11px;
+}
+
+.section-title h2 {
+    font-size: 32px;
+    margin-top: 9px;
+}
+
+.section-title p {
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* EDUCATION PROFILE */
+
+.profile-section {
+    padding: 75px 0 60px;
+}
+
+.profile-card {
+    background: white;
+    border-radius: 22px;
+    padding: 35px;
+    box-shadow: 0 10px 35px rgba(75,40,120,0.08);
+    border: 1px solid #eee5ff;
+}
+
+.profile-heading {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.profile-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 16px;
+    background: var(--light-purple);
+    display: grid;
+    place-items: center;
+    font-size: 27px;
+}
+
+.profile-heading h3 {
+    font-size: 22px;
+}
+
+.profile-heading p {
+    color: var(--text);
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 17px;
+}
+
+.detail {
+    padding: 19px;
+    background: #faf8ff;
+    border-radius: 14px;
+    border: 1px solid #f0e8ff;
+    transition: 0.3s;
+}
+
+.detail:hover {
+    transform: translateY(-4px);
+    border-color: #cbb0f5;
+}
+
+.detail small {
+    color: #8b7c9b;
+    font-size: 11px;
+    display: block;
+    margin-bottom: 7px;
+    letter-spacing: 1px;
+}
+
+.detail strong {
+    color: var(--dark);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* AREAS OF INTEREST */
+
+.interest-section {
+    padding: 55px 0 75px;
+}
+
+.interests {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.interests span {
+    padding: 12px 21px;
+    background: white;
+    border: 1px solid #e6d8ff;
+    border-radius: 30px;
+    color: var(--purple);
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.interests span:hover {
+    background: var(--purple);
+    color: white;
+    transform: translateY(-5px);
+    box-shadow: 0 7px 18px rgba(113,56,189,0.2);
+}
+
+/* LEARNING APPROACH */
+
+.learning-section {
+    padding: 75px 0;
+    background: #f2ecfc;
+}
+
+.approach-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.approach-card {
+    background: white;
+    padding: 28px 23px;
+    border-radius: 19px;
+    border: 1px solid #eee5ff;
+    box-shadow: 0 8px 25px rgba(75,40,120,0.06);
+    transition: 0.3s ease;
+}
+
+.approach-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 30px rgba(113,56,189,0.13);
+    border-color: #cbb0f5;
+}
+
+.approach-icon {
+    width: 53px;
+    height: 53px;
+    background: #f1e9ff;
+    border-radius: 15px;
+    display: grid;
+    place-items: center;
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.approach-card h3 {
+    font-size: 16px;
+    color: var(--purple);
+    margin-bottom: 11px;
+}
+
+.approach-card p {
+    color: var(--text);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* TECHNICAL LEARNING IMAGE CARD */
+
+.learning-card {
+    max-width: 850px;
+    margin: 45px auto 0;
+    padding: 27px;
+    background: white;
+    border-radius: 22px;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    box-shadow: 0 10px 30px rgba(75,40,120,0.07);
+    border: 1px solid #eee5ff;
+}
+
+.learning-image {
+    width: 155px;
+    height: 125px;
+    flex-shrink: 0;
+    border-radius: 16px;
+    overflow: hidden;
+    background: var(--light-purple);
+}
+
+.learning-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s;
+}
+
+.learning-image img:hover {
+    transform: scale(1.08);
+}
+
+.learning-content .label {
+    color: var(--purple);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 9px;
+    display: block;
+}
+
+.learning-content h3 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.learning-content p {
+    font-size: 13px;
+    color: var(--text);
+    line-height: 1.9;
+}
+
+/* QUOTE */
+
+.quote {
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.quote h2 {
+    font-size: 32px;
+    line-height: 1.5;
+}
+
+.quote h2 span {
+    color: var(--purple);
+}
+
+.quote p {
+    margin-top: 14px;
+    color: var(--text);
+    font-size: 13px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #302044;
+    color: white;
+    text-align: center;
+    padding: 24px;
+    font-size: 12px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width:850px) {
+    .approach-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(max-width:700px) {
+
+    nav {
+        padding: 15px 5%;
+        flex-direction: column;
+        gap: 13px;
+    }
+
+    nav ul {
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav ul a {
+        font-size: 12px;
+    }
+
+    .container {
+        width: 90%;
+    }
+
+    .hero {
+        padding: 58px 5%;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-card {
+        padding: 23px;
+    }
+
+    .profile-heading h3 {
+        font-size: 19px;
+    }
+
+    .approach-grid {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    .approach-card {
+        padding: 24px;
+    }
+
+    .learning-card {
+        flex-direction: column;
+        text-align: center;
+        padding: 23px;
+    }
+
+    .learning-image {
+        width: 150px;
+        height: 115px;
+    }
+
+    .section-title h2 {
+        font-size: 26px;
+    }
+
+    .quote h2 {
+        font-size: 27px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+    <div class="logo">Shivani<span>Portfolio</span></div>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="college.html" class="active">Education</a></li>
+        <li><a href="project.html">Projects</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="tag">MY EDUCATION</div>
+
+    <h1>My <span>Academic Journey.</span></h1>
+
+    <p>
+        Learning engineering concepts and exploring the fields
+        of Artificial Intelligence and Data Science.
+    </p>
+
+    <div class="motto">
+        ✦ LEARN • GROW • ACHIEVE ✦
+    </div>
+
+</section>
+
+<!-- EDUCATION PROFILE -->
+
+<section class="profile-section">
+
+<div class="container">
+
+    <div class="section-title">
+        <small>EDUCATION PROFILE</small>
+        <h2>My Academic Background</h2>
+    </div>
+
+    <div class="profile-card">
+
+        <div class="profile-heading">
+
+            <div class="profile-icon">🎓</div>
+
+            <div>
+                <h3>Engineering Student</h3>
+                <p>Artificial Intelligence and Data Science</p>
+            </div>
+
+        </div>
+
+        <div class="details-grid">
+
+            <div class="detail">
+                <small>NAME</small>
+                <strong>Shivani Maske</strong>
+            </div>
+
+            <div class="detail">
+                <small>PROGRAM</small>
+                <strong>Engineering</strong>
+            </div>
+
+            <div class="detail">
+                <small>SPECIALIZATION</small>
+                <strong>Artificial Intelligence and Data Science</strong>
+            </div>
+
+            <div class="detail">
+                <small>COLLEGE NAME</small>
+                <strong>Annasaheb Dange College Of Engineering, Ashta</strong>
+            </div>
+
+            <div class="detail">
+                <small>CURRENT YEAR</small>
+                <strong>Third Year</strong>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- AREAS OF INTEREST -->
+
+<section class="interest-section">
+
+<div class="container">
+
+    <div class="section-title">
+        <small>WHAT I LOVE TO EXPLORE</small>
+        <h2>Areas of Interest</h2>
+    </div>
+
+    <div class="interests">
+
+        <span>Artificial Intelligence</span>
+        <span>Data Science</span>
+        <span>Programming</span>
+        <span>Web Development</span>
+        <span>Machine Learning</span>
+        <span>Data Analyst</span>
+
+    </div>
+
+</div>
+</section>
+
+<!-- LEARNING APPROACH -->
+
+<section class="learning-section">
+
+<div class="container">
+
+    <div class="section-title">
+
+        <small>MY LEARNING APPROACH</small>
+
+        <h2>
+            Learn. Practice.
+            <span style="color:#7138bd;">Improve.</span>
+        </h2>
+
+        <p style="color:#82758f; margin-top:10px;">
+            My learning journey is based on curiosity,
+            consistency and practical experience.
+        </p>
+
+    </div>
+
+    <div class="approach-grid">
+
+        <div class="approach-card">
+            <div class="approach-icon">📚</div>
+            <h3>Continuous Learning</h3>
+            <p>
+                Learning new technologies, concepts and
+                skills to improve my knowledge every day.
+            </p>
+        </div>
+
+        <div class="approach-card">
+            <div class="approach-icon">💻</div>
+            <h3>Practical Implementation</h3>
+            <p>
+                Applying theoretical knowledge through
+                coding, experiments and practical tasks.
+            </p>
+        </div>
+
+        <div class="approach-card">
+            <div class="approach-icon">🧠</div>
+            <h3>Problem Solving</h3>
+            <p>
+                Improving logical thinking and developing
+                solutions to real-world problems.
+            </p>
+        </div>
+
+        <div class="approach-card">
+            <div class="approach-icon">🚀</div>
+            <h3>Project Based Learning</h3>
+            <p>
+                Building projects to gain practical
+                experience in AI, Data Science and Web Development.
+            </p>
+        </div>
+
+        <div class="approach-card">
+            <div class="approach-icon">🤝</div>
+            <h3>Collaboration</h3>
+            <p>
+                Sharing ideas, learning from others and
+                improving teamwork and communication skills.
+            </p>
+        </div>
+
+        <div class="approach-card">
+            <div class="approach-icon">🎯</div>
+            <h3>Consistent Improvement</h3>
+            <p>
+                Practicing regularly, learning from mistakes
+                and continuously improving my technical skills.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- TECHNICAL LEARNING -->
+
+    <div class="learning-card">
+
+        <div class="learning-image">
+
+            <img
+                src="https://smartdev.com/wp-content/uploads/2023/11/thailand-education-technology.webp"
+                alt="Technical Learning">
+
+        </div>
+
+        <div class="learning-content">
+
+            <span class="label">CONTINUOUS LEARNING</span>
+
+            <h3>Technical Learning</h3>
+
+            <p>
+                Studying engineering concepts and developing
+                a strong foundation in Artificial Intelligence
+                and Data Science.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- QUOTE -->
+
+<section class="quote">
+
+    <h2>
+        Knowledge is<br>
+        <span>the first step.</span>
+    </h2>
+
+    <p>
+        Consistent practice, curiosity and practical projects
+        help me grow every day.
+    </p>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    © 2026 Shivani Portfolio | Designed with 💜
+</footer>
+
+</body>
+</html>

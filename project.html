@@ -1,0 +1,619 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Projects | Shivani Maske</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --purple: #5925d5;
+    --dark: #17152c;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: var(--dark);
+    background: white;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* NAVBAR */
+
+.site-header {
+    background: white;
+    padding: 18px 0;
+    box-shadow: 0 3px 15px rgba(70,40,130,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.brand {
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: 800;
+    color: var(--dark);
+}
+
+.logo {
+    background: var(--purple);
+    color: white;
+    padding: 7px 12px;
+    border-radius: 10px;
+    margin-right: 6px;
+}
+
+.brand span:last-child {
+    color: var(--purple);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    color: #49435f;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--purple);
+}
+
+.navbtn {
+    background: var(--purple);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+}
+
+.navbtn:hover {
+    background: #39139d;
+    color: white;
+}
+
+/* HERO SECTION */
+
+.page-hero {
+    padding: 65px 0;
+    background:
+        radial-gradient(circle at 85% 20%, #d8caff, transparent 30%),
+        linear-gradient(115deg, #f8f5ff, #eee7ff);
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 30px;
+}
+
+.eyebrow {
+    color: var(--purple);
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.page-hero h1 {
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.15;
+    margin-bottom: 18px;
+}
+
+em {
+    color: var(--purple);
+    font-style: italic;
+}
+
+.page-hero p {
+    font-size: 17px;
+    color: #625b78;
+    max-width: 620px;
+}
+
+.hero-art {
+    text-align: center;
+}
+
+.hero-art img {
+    width: 100%;
+    max-height: 210px;
+    object-fit: contain;
+}
+
+/* PROJECT SECTION */
+
+.section {
+    padding: 65px 0;
+    background:
+        radial-gradient(circle at 5% 15%, #eee7ff, transparent 28%),
+        radial-gradient(circle at 95% 90%, #e9e0ff, transparent 28%),
+        #faf9ff;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    color: #716b83;
+    max-width: 650px;
+    margin: auto;
+}
+
+/* PROJECT CARDS */
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.project {
+    background: white;
+    border: 1px solid #e9e1ff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(77,42,150,0.09);
+    transition: 0.3s ease;
+}
+
+.project:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 32px rgba(77,42,150,0.16);
+}
+
+/* SMALLER PROJECT PREVIEWS */
+
+.preview {
+    min-height: 165px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px;
+}
+
+.purple {
+    background: linear-gradient(135deg, #e9dfff, #cbb8ff);
+}
+
+.green {
+    background: linear-gradient(135deg, #e1f5f0, #c2e8df);
+}
+
+.mock {
+    width: 75%;
+    max-width: 280px;
+    min-height: 125px;
+    background: rgba(255,255,255,0.94);
+    border-radius: 14px;
+    padding: 15px;
+    box-shadow: 0 8px 20px rgba(40,25,90,0.12);
+}
+
+.mock b {
+    font-size: 18px;
+    color: var(--purple);
+}
+
+.mock hr {
+    border: 0;
+    height: 2px;
+    background: #e4dcf7;
+    margin: 9px 0;
+}
+
+.mock p {
+    background: #f4f0ff;
+    color: #55447c;
+    padding: 5px 9px;
+    border-radius: 7px;
+    margin: 6px 0;
+    font-size: 11px;
+}
+
+.green .mock p {
+    background: #eaf7f3;
+    color: #286d5d;
+}
+
+/* PROJECT CONTENT */
+
+.project-body {
+    padding: 20px;
+}
+
+.project-body small {
+    color: var(--purple);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+
+.project-body h2 {
+    font-size: 21px;
+    margin: 10px 0;
+}
+
+.project-body p {
+    color: #68617b;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+/* GITHUB BUTTON */
+
+.github-btn {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background: var(--purple);
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.github-btn:hover {
+    background: #35108e;
+    transform: scale(1.04);
+}
+
+/* PROJECT NOTE */
+
+.project-note {
+    margin-top: 35px;
+    padding: 22px;
+    background: #eee8ff;
+    border-left: 5px solid var(--purple);
+    border-radius: 12px;
+    color: #51456e;
+    text-align: center;
+}
+
+.project-note b {
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #211640;
+    color: white;
+    padding: 25px 0;
+}
+
+.foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    font-size: 13px;
+}
+
+.foot span {
+    color: #d0c5ed;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width: 850px) {
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .projects {
+        grid-template-columns: 1fr;
+        max-width: 550px;
+        margin: auto;
+    }
+
+    .hero-art img {
+        max-height: 170px;
+    }
+}
+
+@media(max-width: 600px) {
+
+    .nav {
+        flex-direction: column;
+    }
+
+    nav {
+        gap: 13px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .page-hero {
+        padding: 45px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .project-body h2 {
+        font-size: 20px;
+    }
+
+    .foot {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header class="site-header">
+
+    <div class="container nav">
+
+        <a class="brand" href="index.html">
+            <span class="logo">S</span>
+            Shivani<span>Portfolio</span>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="college.html">Education</a>
+            <a class="active" href="project.html">Projects</a>
+            <a class="navbtn" href="signup.html">Contact</a>
+        </nav>
+
+    </div>
+
+</header>
+
+<main>
+
+<!-- HERO SECTION -->
+
+<section class="page-hero">
+
+    <div class="container hero-grid">
+
+        <div>
+
+            <p class="eyebrow">MY WORK &amp; PRACTICE</p>
+
+            <h1>
+                My Creative<br>
+                <em>Projects.</em>
+            </h1>
+
+            <p>
+                Exploring technology, solving real-world
+                problems and transforming ideas into
+                practical solutions through Engineering,
+                Artificial Intelligence and Data Science.
+            </p>
+
+        </div>
+
+        <div class="hero-art">
+
+            <img
+                src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=900"
+                alt="Technology and Innovation">
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS SECTION -->
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <p class="eyebrow">WHAT I HAVE BEEN WORKING ON</p>
+
+            <h2>
+                My <em>Featured Projects</em>
+            </h2>
+
+            <p>
+                These projects reflect my interest in
+                technology, problem-solving, management
+                systems and women's safety.
+            </p>
+
+        </div>
+
+        <div class="projects">
+
+            <!-- PROJECT 1 -->
+
+            <article class="project">
+
+                <div class="preview purple">
+
+                    <div class="mock">
+
+                        <b>Fleet Management</b>
+
+                        <hr>
+
+                        <p>🚗 Vehicle Tracking</p>
+                        <p>📍 Fleet Monitoring</p>
+                        <p>⚙ Maintenance Management</p>
+
+                    </div>
+
+                </div>
+
+                <div class="project-body">
+
+                    <small>
+                        WEB DEVELOPMENT • MANAGEMENT SYSTEM
+                    </small>
+
+                    <h2>Fleet Management System</h2>
+
+                    <p>
+                        A Fleet Management System designed
+                        to manage and monitor vehicles
+                        efficiently. It focuses on vehicle
+                        tracking, fleet operations,
+                        maintenance records and improving
+                        transportation management.
+                    </p>
+
+                    <a class="github-btn"
+   href="https://github.com/8329293574/Fleet-Management-System"
+   target="_blank"
+   rel="noopener noreferrer">
+   View on GitHub ↗
+</a>
+
+                </div>
+
+            </article>
+
+            <!-- PROJECT 2 -->
+
+            <article class="project">
+
+                <div class="preview green">
+
+                    <div class="mock">
+
+                        <b>Women Safety</b>
+
+                        <hr>
+
+                        <p>🗺 Safety Heatmap</p>
+                        <p>📍 Location Analysis</p>
+                        <p>🛡 Safety Awareness</p>
+
+                    </div>
+
+                </div>
+
+                <div class="project-body">
+
+                    <small>
+                        DATA SCIENCE • HEATMAP • SAFETY
+                    </small>
+
+                    <h2>Women Safety Using Heatmap</h2>
+
+                    <p>
+                        A Women Safety project that uses
+                        heatmap visualization to display
+                        areas based on safety-related
+                        information. It aims to help users
+                        understand location patterns and
+                        identify areas that may require
+                        more attention.
+                    </p>
+
+                    <a class="github-btn"
+   href="https://github.com/8329293574/She-Shield"
+   target="_blank"
+   rel="noopener noreferrer">
+   View on GitHub ↗
+</a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+        <!-- PROJECT NOTE -->
+
+        <div class="project-note">
+
+            <b>My Learning Philosophy</b>
+
+            <p>
+                Every project is an opportunity to learn,
+                experiment, improve technical skills and
+                create meaningful solutions.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="container foot">
+
+        <b>Shivani Maske</b>
+
+        <span>Engineering • AI &amp; Data Science</span>
+
+        <span>© 2026 Shivani Maske</span>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
